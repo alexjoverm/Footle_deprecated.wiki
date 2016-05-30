@@ -11,7 +11,9 @@
  * ***[chai-things](https://github.com/chaijs/chai-things)***: Support for array assertions.
  * ***[chai-as-promised](https://github.com/domenic/chai-as-promised)***: Support for promises.
 
-_Possible future use:_ [Instanbul](https://github.com/gotwarlost/istanbul) and [Insparta](https://github.com/douglasduteil/isparta) for code coverage.
+***Future considerations***:_ 
+* [Instanbul](https://github.com/gotwarlost/istanbul) and [Insparta](https://github.com/douglasduteil/isparta) for code coverage.
+* [jsdom](https://github.com/tmpvar/jsdom) for React testing (consider if it makes testing quicker).
 
 
 ## Server and Client
@@ -21,4 +23,4 @@ Footle uses different configurations for client and server:
 * **Server**:
 ** 
 * **Client**:
-**
+** 
