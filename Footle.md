@@ -20,6 +20,6 @@
 Footle uses different configurations for client and server:
 
 * **Server**:
-** Uses `mocha` with config file `test/config/mocha.conf.js`
+ * Uses `mocha` with config file `test/config/mocha.conf.js`
 * **Client**:
-** Uses `karma` with config file `test/config/karma.conf.js` 
+ * Uses `karma` with config file `test/config/karma.conf.js` 
