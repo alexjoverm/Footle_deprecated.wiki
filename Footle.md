@@ -11,7 +11,7 @@
  * ***[chai-things](https://github.com/chaijs/chai-things)***: Support for array assertions.
  * ***[chai-as-promised](https://github.com/domenic/chai-as-promised)***: Support for promises.
 
-***Future considerations***:_ 
+***Future considerations***:
 * [Instanbul](https://github.com/gotwarlost/istanbul) and [Insparta](https://github.com/douglasduteil/isparta) for code coverage.
 
 
