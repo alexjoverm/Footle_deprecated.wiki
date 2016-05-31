@@ -1,6 +1,7 @@
 ## Tests
 
-Stub function-returned modules by using this in `proxyquire`:
+### 1. Stub function-returned modules
+Use the following code within `proxyquire`:
 
 ```javascript
 function aux () {}
