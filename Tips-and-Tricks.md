@@ -1,6 +1,6 @@
 ## Tests
 
-### 1. Stub function-returned modules
+#### 1. Stub function-returned modules
 Use the following code within `proxyquire`:
 
 ```javascript
